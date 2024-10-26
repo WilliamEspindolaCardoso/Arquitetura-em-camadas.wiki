@@ -1,2 +1,1 @@
-Trabalho de Arquitetura de Software
-UniSATC
+Trabalho de Arquitetura de Software - UniSATC
